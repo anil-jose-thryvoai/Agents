@@ -13,6 +13,9 @@ ENV/
 test.py
 **/test.py
 
+# Project memory
+claude.md
+
 # Python
 __pycache__/
 *.py[cod]
